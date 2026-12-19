@@ -65,7 +65,7 @@ const Expertise = () => {
             to="/contact"
             className="motion-arrow inline-flex items-center gap-2 bg-[#8C6D58] hover:bg-[#A3826C] text-[#FDFBF7] font-semibold px-8 py-3.5 rounded-full text-xs uppercase tracking-wider transition-all whitespace-nowrap shadow-md dark:bg-[#B18B70] dark:hover:bg-[#C09A7F] dark:text-[#11100F]"
           >
-            <span>Book Consultation</span>
+            <span>Get in Touch</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </ScrollReveal>

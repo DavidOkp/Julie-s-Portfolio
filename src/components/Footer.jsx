@@ -45,7 +45,7 @@ const Footer = () => {
             to="/contact"
             className="motion-arrow inline-flex items-center gap-2 rounded-full bg-[#FDFBF7] px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-[#1A1412] shadow-lg transition-all hover:bg-[#EADFCF] shrink-0"
           >
-            <span>Book Consultation</span>
+            <span>Get in Touch</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

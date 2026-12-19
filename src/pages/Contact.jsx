@@ -7,11 +7,11 @@ const Contact = () => {
     <div className='py-12 px-6 bg-[#F5EFE6] min-h-[calc(100vh-80px)] dark:bg-[#11100F]'>
       <div className="max-w-7xl mx-auto ">
         <ScrollReveal className="max-w-3xl mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#EADFCF]/80 border border-[#D9C7B0] text-[#5C4A3E] text-[11px] font-bold tracking-widest mb-6 dark:border-white/10 dark:bg-[#211E1B] dark:text-[#B8ADA1]">
+          {/* <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#EADFCF]/80 border border-[#D9C7B0] text-[#5C4A3E] text-[11px] font-bold tracking-widest mb-6 dark:border-white/10 dark:bg-[#211E1B] dark:text-[#B8ADA1]">
             <Lightbulb className='w-3.5 h-3.5' />
             <span>EXECUTIVE MANAGEMENT</span>
-          </div>
-          <h1 className=" text-4xl sm:text-6xl font-extrabold text-[#1A1412] tracking-tight mb-6 dark:text-[#F5F0E9]">Schedule a Strategic <span className="font-light italic text-[#8C6D58] sm:text-6xl dark:text-[#B18B70]">Consultation</span></h1>
+          </div> */}
+          <h1 className="pt-8 text-4xl sm:text-6xl font-extrabold text-[#1A1412] tracking-tight mb-6 dark:text-[#F5F0E9]">Schedule a Strategic <span className="font-light italic text-[#8C6D58] sm:text-6xl dark:text-[#B18B70]">Consultation</span></h1>
           <p className="text-[#5C4A3E] text-lg leading-relaxed dark:text-[#B8ADA1]">Reach out for executive board advisory, financial restructuring audits, healthcare management consulting, or mentorship opportunities.</p>
         </ScrollReveal>
 

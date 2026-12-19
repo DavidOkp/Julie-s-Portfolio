@@ -173,7 +173,7 @@ const Navbar = () => {
             to="/contact"
               className="motion-arrow inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#1A1412] py-3.5 text-sm font-semibold text-[#FDFBF7] shadow-md transition-colors hover:bg-[#382C27] dark:bg-[#F5F0E9] dark:text-[#11100F] dark:hover:bg-[#EADFCF]"
           >
-            <span>Book Consultation</span>
+            <span>Get in Touch</span>
             <ArrowRight className="h-4 w-4 text-[#D9C7B0] dark:text-[#8C6D58]" />
           </Link>
 
