@@ -23,6 +23,8 @@ import {
   siTiktok,
   siInstagram,
 } from 'simple-icons'
+import headshotImage from '../assets/red-head-shot.webp'
+
 
 const PLATFORMS = {
   ALL: 'all',
@@ -55,8 +57,7 @@ const mediaCards = [
     platform: PLATFORMS.YOUTUBE,
     category: 'Financial Strategy',
     metaText: '8 min watch',
-    image:
-      'https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=1200&auto=format&fit=crop',
+    image: headshotImage,
     url: platformUrls.youtube,
     ctaText: 'Watch on YouTube',
   },

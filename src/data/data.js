@@ -1,3 +1,5 @@
+import headshotImage from '../assets/red-head-shot.webp'
+  
   export const insightCards = [
   {
     id: 1,
@@ -5,7 +7,7 @@
     snippet: 'Discover strategic frameworks for balancing working capital, maintaining operational liquidity, and driving sustainable enterprise growth.',
     category: 'Financial Strategy',
     readTime: '8 min watch',
-    image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=1200&auto=format&fit=crop',
+    image: headshotImage,
     youtubeUrl: 'https://youtube.com/@julianaedeonuh', // Replace with exact video link
   },
   {

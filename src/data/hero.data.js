@@ -1,6 +1,6 @@
 import headshotImage from '../assets/red-head-shot.webp'
 import image2 from '../assets/black-pose.webp'
-import image3 from '../assets/image-seating.webp'
+import image3 from '../assets/madamJ.webp'
 
 export const heroSlides = [
     {
@@ -10,8 +10,7 @@ export const heroSlides = [
         titleStart: 'How do you ',
         titleHighlight: 'scale and structure',
         titleEnd: ' your business with absolute clarity?',
-        description:
-            'It begins where financial discipline meets operational courage. Guided by 14+ years as Co-Founder and CFO at Deda Hospital Ltd, I combine institutional governance with dedicated, hands-on advisory-helping visionaries turn complex financial architecture into clear roadmaps for resilient scale.',
+        description: 'It begins where financial discipline meets operational courage. Guided by 14+ years as Co-Founder and CFO at Deda Hospital Ltd, I combine institutional governance with dedicated, hands-on advisory-helping visionaries turn complex financial architecture into clear roadmaps for resilient scale.',
         accentQuote: 'Wherever you are on your growth journey, I am here to help you thrive.',
         metric: '14+ Years',
         metricLabel: 'Co-Founder & CFO Leadership',
@@ -53,7 +52,7 @@ export const heroSlides = [
         metricLabel: 'Enterprise Transformation',
         image: image3,
         watermark: 'Board Governance',
-        ctaText: 'Partner with Juliana',
+        ctaText: 'Get in Touch',
         ctaLink: '/contact',
         badgePill: 'Board Governance',
     },

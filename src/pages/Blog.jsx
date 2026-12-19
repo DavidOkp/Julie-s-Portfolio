@@ -9,11 +9,11 @@ const Blog = () => {
       <div className="max-w-7xl mx-auto">
 
         <ScrollReveal className="max-w-3xl mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EADFCF]/50 border border-[#D9C7B0] text-[#5C4A3E] text-[11px] font-bold uppercase tracking-widest mb-6 dark:border-white/10 dark:bg-[#211E1B] dark:text-[#B8ADA1]">
-            <Lightbulb className="w-3.5 h-3.5 text-[#8C6D58]" />
-            <span>Thought Leadership & Insights</span>
-          </div>
-          <h1 className="text-4xl sm:text-6xl font-extrabold text-[#1A1412] tracking-tight mb-6 dark:text-[#F5F0E9]">
+              {/* <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EADFCF]/50 border border-[#D9C7B0] text-[#5C4A3E] text-[11px] font-bold uppercase tracking-widest mb-6 dark:border-white/10 dark:bg-[#211E1B] dark:text-[#B8ADA1]">
+                <Lightbulb className="w-3.5 h-3.5 text-[#8C6D58]" />
+                <span>Thought Leadership & Insights</span>
+              </div> */}
+          <h1 className="pt-8 text-4xl sm:text-6xl font-extrabold text-[#1A1412] tracking-tight mb-6 dark:text-[#F5F0E9]">
             Executive Perspectives on <span className="font-light italic text-[#8C6D58] dark:text-[#B18B70]">Finance & Growth</span>
           </h1>
           <p className="text-[#5C4A3E] text-lg leading-relaxed dark:text-[#B8ADA1]">

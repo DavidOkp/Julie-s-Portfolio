@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
-  ArrowRight,
   Award,
   Lightbulb,
   Target,
@@ -11,7 +10,8 @@ import {
   Play,
   Pause,
   ChevronLeft,
-  ChevronRight
+  ChevronRight,
+  ArrowRight
 } from 'lucide-react'
 import profileImage from '../assets/juliee-onuh.webp'
 import image2 from '../assets/black-pose.webp'
@@ -20,6 +20,7 @@ import Insights from '../components/Insights'
 import TypewriterHeadline from '../components/TypewriterHeadline'
 import ScrollReveal from '../components/ScrollReveal'
 import { heroSlides } from '../data/hero.data'
+import { competencies } from '../data/expertise.data'
 
 
 const TYPEWRITER_TYPING_SPEED_MS = 40
@@ -274,15 +275,15 @@ const About = () => {
                       }`}
                   >
                     {/* Eyebrow / Tag */}
-                    <div className="mb-3.5 sm:mb-6 inline-flex flex-wrap items-center gap-1.5 sm:gap-2 rounded-full border border-[#D9C7B0]/80 bg-[#FDFBF7]/90 px-2.5 sm:px-4 py-1 sm:py-2 text-[8.5px] sm:text-[11px] font-bold uppercase tracking-[0.08em] sm:tracking-[0.14em] text-[#5C4A3E] shadow-[0_8px_24px_rgba(26,20,18,0.04)] backdrop-blur-sm dark:border-white/10 dark:bg-[#191715]/90 dark:text-[#B8ADA1] dark:shadow-none">
+                    {/* <div className="mb-3.5 sm:mb-6 inline-flex flex-wrap items-center gap-1.5 sm:gap-2 rounded-full border border-[#D9C7B0]/80 bg-[#FDFBF7]/90 px-2.5 sm:px-4 py-1 sm:py-2 text-[8.5px] sm:text-[11px] font-bold uppercase tracking-[0.08em] sm:tracking-[0.14em] text-[#5C4A3E] shadow-[0_8px_24px_rgba(26,20,18,0.04)] backdrop-blur-sm dark:border-white/10 dark:bg-[#191715]/90 dark:text-[#B8ADA1] dark:shadow-none">
                       <Lightbulb className="h-2.5 w-2.5 sm:h-3.5 sm:w-3.5 text-[#8C6D58] dark:text-[#B18B70]" />
                       <span>{slide.tag}</span>
                       <span className="hidden sm:inline text-[#8C6D58]/60 dark:text-[#B18B70]/60">•</span>
                       <span className="hidden sm:inline text-[#8C6D58] dark:text-[#B18B70] font-semibold">{slide.badge}</span>
-                    </div>
+                    </div> */}
 
                     {/* Headline */}
-                    <h1 id={isActive ? "about-hero-title" : undefined} className="mb-4 sm:mb-6 max-w-[15ch] text-3xl sm:text-5xl lg:text-[4.2rem] xl:text-[4.5rem] font-extrabold leading-[1.12] sm:leading-[1.04] text-[#1A1412] dark:text-[#F5F0E9]">
+                    <h1 id={isActive ? "about-hero-title" : undefined} className="mb-4 sm:mb-6 max-w-[20ch] text-3xl sm:text-5xl lg:text-[3.2rem] xl:text-[3.2rem] font-extrabold leading-[1.12] sm:leading-[1.04] text-[#1A1412] dark:text-[#F5F0E9]">
                       <TypewriterHeadline
                         titleStart={slide.titleStart}
                         titleHighlight={slide.titleHighlight}
@@ -643,37 +644,61 @@ const About = () => {
         </div>
       </ScrollReveal>
 
-      <section aria-labelledby="expertise-title" className="mx-auto max-w-7xl px-6 pb-24">
-        <div className="border-t border-[#EADFCF] dark:border-white/10 pt-12">
-          <ScrollReveal className="mb-8 max-w-2xl">
+      <section className="py-12 pb-24 px-6 bg-[#F5EFE6] min-h-[calc(100vh-80px)] dark:bg-[#11100F]">
+        <div className="max-w-7xl mx-auto">
+          
+           <ScrollReveal className="mb-8 max-w-2xl">
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#8C6D58] dark:text-[#B18B70]">Areas of focus</p>
             <h2 id="expertise-title" className="text-3xl font-bold tracking-tight text-[#1A1412] sm:text-4xl dark:text-[#F5F0E9]">Where strategy becomes action</h2>
           </ScrollReveal>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
-            <ScrollReveal as="article" className="p-8 rounded-3xl bg-[#F4EFE6] border border-[#EADFCF] hover:border-[#8C6D58]/50 transition-all shadow-sm motion-lift dark:bg-[#191715] dark:border-white/10 hover:dark:border-[#B18B70]/50">
-              <Target className="w-8 h-8 text-[#8C6D58] dark:text-[#B18B70] mb-4" />
-              <h3 className="text-lg font-bold text-[#1A1412] dark:text-[#F5F0E9] mb-2">Strategic Restructuring</h3>
-              <p className="text-[#5C4A3E] dark:text-[#B8ADA1] text-sm leading-relaxed">
-                Designing internal control systems and capital allocation strategies that ensure operational efficiency.
-              </p>
-            </ScrollReveal>
 
-            <ScrollReveal as="article" delay={80} className="p-8 rounded-3xl bg-[#F4EFE6] border border-[#EADFCF] hover:border-[#8C6D58]/50 transition-all shadow-sm motion-lift dark:bg-[#191715] dark:border-white/10 hover:dark:border-[#B18B70]/50">
-              <Briefcase className="w-8 h-8 text-[#8C6D58] dark:text-[#B18B70] mb-4" />
-              <h3 className="text-lg font-bold text-[#1A1412] dark:text-[#F5F0E9] mb-2">Healthcare Governance</h3>
-              <p className="text-[#5C4A3E] dark:text-[#B8ADA1] text-sm leading-relaxed">
-                Directing administrative and fiscal growth at Deda Hospital Ltd to align clinical services with corporate profitability.
-              </p>
-            </ScrollReveal>
-
-            <ScrollReveal as="article" delay={160} className="p-8 rounded-3xl bg-[#F4EFE6] border border-[#EADFCF] hover:border-[#8C6D58]/50 transition-all shadow-sm motion-lift dark:bg-[#191715] dark:border-white/10 hover:dark:border-[#B18B70]/50">
-              <ShieldCheck className="w-8 h-8 text-[#8C6D58] dark:text-[#B18B70] mb-4" />
-              <h3 className="text-lg font-bold text-[#1A1412] dark:text-[#F5F0E9] mb-2">Institutional Integrity</h3>
-              <p className="text-[#5C4A3E] dark:text-[#B8ADA1] text-sm leading-relaxed">
-                Upholding governance standards across compliance, internal audits, and risk assessment models.
-              </p>
-            </ScrollReveal>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            {competencies.map((card, idx) => {
+              const Icon = card.icon
+              return (
+                <ScrollReveal
+                  as="article"
+                  key={idx}
+                  delay={idx * 65}
+                  className="p-8 rounded-3xl bg-[#FDFBF7] border border-[#EADFCF] hover:border-[#8C6D58] transition-all hover:shadow-lg flex flex-col justify-between group motion-lift dark:bg-[#191715] dark:border-white/10 hover:dark:border-[#B18B70]"
+                >
+                  <div>
+                    <div className="flex items-center justify-between mb-6">
+                      <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] text-[#8C6D58] flex items-center justify-center group-hover:bg-[#1A1412] group-hover:text-[#FDFBF7] transition-colors dark:bg-[#211E1B] dark:text-[#B18B70] dark:group-hover:bg-[#B18B70] dark:group-hover:text-[#11100F]">
+                        <Icon className="w-6 h-6" />
+                      </div>
+                      <span className="text-xs font-bold text-[#8C6D58]/60 font-mono dark:text-[#B18B70]/70">0{idx + 1}</span>
+                    </div>
+                    <h3 className="text-xl font-bold text-[#1A1412] mb-3 group-hover:text-[#8C6D58] transition-colors dark:text-[#F5F0E9] dark:group-hover:text-[#B18B70]">
+                      {card.title}
+                    </h3>
+                    <p className="text-[#5C4A3E] text-sm leading-relaxed dark:text-[#B8ADA1]">
+                      {card.desc}
+                    </p>
+                  </div>
+                </ScrollReveal>
+              )
+            })}
           </div>
+
+          <ScrollReveal as="section" className="p-8 sm:p-12 rounded-3xl bg-[#1A1412] text-[#FDFBF7] flex flex-col sm:flex-row items-center justify-between gap-8 border border-[#382C27] shadow-xl dark:bg-[#191715] dark:border-white/10">
+            <div className="max-w-2xl">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[#D9C7B0] block mb-2 dark:text-[#B18B70]">
+                Advisory Engagement
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-light">
+                Need strategic oversight for your financial restructuring?
+              </h2>
+            </div>
+            <Link
+              to="/contact"
+              className="motion-arrow inline-flex items-center gap-2 bg-[#8C6D58] hover:bg-[#A3826C] text-[#FDFBF7] font-semibold px-8 py-3.5 rounded-full text-xs uppercase tracking-wider transition-all whitespace-nowrap shadow-md dark:bg-[#B18B70] dark:hover:bg-[#C09A7F] dark:text-[#11100F]"
+            >
+              <span>Get in Touch</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </ScrollReveal>
+
         </div>
       </section>
     </div>
