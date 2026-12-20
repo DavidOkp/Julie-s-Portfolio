@@ -1,3 +1,5 @@
+import { siFacebook, siTiktok, siApplepodcasts } from 'simple-icons'
+
 export const SocialIcon = ({ name, className = 'w-4 h-4' }) => {
   const iconKey = name?.toLowerCase()
 
@@ -60,6 +62,43 @@ export const SocialIcon = ({ name, className = 'w-4 h-4' }) => {
           aria-hidden="true"
         >
           <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.503 17.306c-.216.353-.674.464-1.027.25-2.812-1.718-6.351-2.106-10.521-1.153-.404.093-.807-.162-.9-.566-.092-.404.162-.806.566-.9 4.562-1.043 8.484-.6 11.632 1.341.353.216.464.674.25 1.028zm1.469-3.266c-.272.443-.852.584-1.295.312-3.219-1.979-8.125-2.551-11.933-1.395-.499.151-1.03-.133-1.182-.633-.151-.499.133-1.03.633-1.182 4.354-1.321 9.775-.681 13.465 1.589.443.272.584.852.312 1.309zm.126-3.41c-3.86-2.292-10.226-2.503-13.896-1.389-.592.179-1.22-.164-1.399-.756-.179-.592.164-1.22.756-1.399 4.225-1.283 11.258-1.037 15.698 1.597.534.316.708 1.01.391 1.544-.316.533-1.01.708-1.55.392z" />
+        </svg>
+      )
+
+    case 'facebook':
+      return (
+        <svg
+          className={className}
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          aria-hidden="true"
+        >
+          <path d={siFacebook.path} />
+        </svg>
+      )
+
+    case 'tiktok':
+      return (
+        <svg
+          className={className}
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          aria-hidden="true"
+        >
+          <path d={siTiktok.path} />
+        </svg>
+      )
+
+    case 'apple-podcasts':
+    case 'applepodcasts':
+      return (
+        <svg
+          className={className}
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          aria-hidden="true"
+        >
+          <path d={siApplepodcasts.path} />
         </svg>
       )
 
