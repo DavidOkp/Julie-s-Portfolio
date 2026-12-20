@@ -10,6 +10,7 @@ import Expertise from './pages/Expertise'
 import Credentials from './pages/Credentials'
 import Impact from './pages/Impact'
 import Blog from './pages/Blog'
+import ArticleDetail from './pages/ArticleDetail'
 import Contact from './pages/Contact'
 
 function App() {
@@ -34,6 +35,7 @@ function App() {
               <Route path="/credentials" element={<Credentials />} />
               <Route path="/impact" element={<Impact />} />
               <Route path="/blog" element={<Blog />} />
+              <Route path="/blog/:slug" element={<ArticleDetail />} />
               <Route path="/contact" element={<Contact />} />
             </Route>
           </Routes>
