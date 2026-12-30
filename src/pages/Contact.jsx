@@ -5,7 +5,7 @@ import { SocialIcon } from '../components/SocialIcon'
 import ScrollReveal from '../components/ScrollReveal'
 
 const CONTACT_RECIPIENT_EMAIL =
-  import.meta.env.VITE_CONTACT_EMAIL || 'victorybenson98@gmail.com'
+  import.meta.env.VITE_CONTACT_EMAIL || 'visionarycatalyst@julieonuh.com'
 const CONTACT_ENDPOINT =
   import.meta.env.VITE_CONTACT_ENDPOINT ||
   `https://formsubmit.co/ajax/${CONTACT_RECIPIENT_EMAIL}`
