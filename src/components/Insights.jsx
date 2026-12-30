@@ -63,12 +63,12 @@ const mediaCards = [
   },
   {
     id: 2,
-    title: 'The CFO Advisory Podcast: Institutional Governance & Risk Mitigation',
+    title: 'Purpose Beyond Wealth with Mrs. Juliana Onuh',
     snippet:
-      'An audio deep-dive into how aligning corporate profitability with institutional integrity creates long-term enterprise value.',
+      'Recorded at the Discipleship Annual Conference 2026: a candid conversation on stewardship, values-driven leadership, and lasting impact.',
     platform: PLATFORMS.SPOTIFY,
     category: 'Executive Podcast',
-    metaText: '24 min listen',
+    metaText: '1h listen',
     image:
       'https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=1200&auto=format&fit=crop',
     url: platformUrls.spotify,
@@ -174,7 +174,7 @@ const Insights = () => {
     <ScrollReveal
       as="article"
       key={card.id}
-      className="group grid min-w-0 overflow-hidden rounded-[24px] border border-[#E6D9CA] bg-[#FDFBF7] lg:grid-cols-[1.08fr_0.92fr] motion-lift dark:border-white/10 dark:bg-[#191715]"
+      className="group min-w-0 overflow-hidden rounded-[24px] border border-[#E6D9CA] bg-[#FDFBF7] motion-lift dark:border-white/10 dark:bg-[#191715]"
     >
       {renderCardLink(
         card,
@@ -198,44 +198,38 @@ const Insights = () => {
               {renderActionIcon(card.platform)}
             </span>
           </div>
-        </>,
-        'block min-w-0 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#8C6D58]',
-      )}
 
-      <div className="flex flex-col justify-center p-6 sm:p-9 lg:p-10 xl:p-12">
-        <div className="mb-6 flex items-center gap-3">
-          <span className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#8C6D58] dark:text-[#B18B70]">
-            Featured perspective
-          </span>
-          <span className="h-px flex-1 bg-[#E4D6C6] dark:bg-white/10" />
-          <span className="font-serif text-sm italic text-[#A18166] dark:text-[#B18B70]">01</span>
-        </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9 lg:p-10 xl:p-12">
+            <div className="mb-6 flex items-center gap-3">
+              <span className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#8C6D58] dark:text-[#B18B70]">
+                Featured perspective
+              </span>
+              <span className="h-px flex-1 bg-[#E4D6C6] dark:bg-white/10" />
+              <span className="font-serif text-sm italic text-[#A18166] dark:text-[#B18B70]">01</span>
+            </div>
 
-        <div className="mb-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[#9A7B61] dark:text-[#B18B70]">
-          {card.category}
-        </div>
+            <div className="mb-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[#9A7B61] dark:text-[#B18B70]">
+              {card.category}
+            </div>
 
-        <h3 className="font-sans-serif text-3xl font-normal leading-[1.15] tracking-[-0.035em] text-[#241B15] sm:text-4xl xl:text-[35px] dark:text-[#F5F0E9]">
-          {card.title}
-        </h3>
+            <h3 className="font-sans-serif text-3xl font-normal leading-[1.15] tracking-[-0.035em] text-[#241B15] transition-colors group-hover:text-[#8C6D58] sm:text-4xl xl:text-[35px] dark:text-[#F5F0E9] dark:group-hover:text-[#B18B70]">
+              {card.title}
+            </h3>
 
-        <p className="mt-5 max-w-lg text-sm leading-7 text-[#756457] sm:text-base sm:leading-8 dark:text-[#B8ADA1]">
-          {card.snippet}
-        </p>
+            <p className="mt-5 max-w-lg text-sm leading-7 text-[#756457] sm:text-base sm:leading-8 dark:text-[#B8ADA1]">
+              {card.snippet}
+            </p>
 
-        <div className="mt-8 border-t border-[#E9DFD4] pt-5 dark:border-white/10">
-          {renderCardLink(
-            card,
-            <>
+            <div className="mt-8 flex items-center justify-between gap-4 border-t border-[#E9DFD4] pt-5 text-sm font-semibold text-[#35271E] dark:border-white/10 dark:text-[#F5F0E9]">
               <span>{card.ctaText}</span>
               <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DCCBB9] transition-all group-hover:border-[#241B15] group-hover:bg-[#241B15] group-hover:text-white">
                 <ArrowUpRight size={18} />
               </span>
-            </>,
-            'flex items-center justify-between gap-4 text-sm font-semibold text-[#35271E] dark:text-[#F5F0E9]',
-          )}
-        </div>
-      </div>
+            </div>
+          </div>
+        </>,
+        'grid min-w-0 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#8C6D58] lg:grid-cols-[1.08fr_0.92fr]',
+      )}
     </ScrollReveal>
   )
 
@@ -264,34 +258,34 @@ const Insights = () => {
               {renderActionIcon(card.platform)}
             </span>
           </div>
+
+          <div className="flex flex-1 flex-col pt-5">
+            <div className="mb-3 flex items-center justify-between gap-3">
+              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#94765E] dark:text-[#B18B70]">
+                {card.category}
+              </span>
+              <span className="text-[10px] text-[#8A7868] dark:text-[#B8ADA1]">{card.metaText}</span>
+            </div>
+
+            <h3 className="font-sans-serif text-xl leading-snug tracking-[-0.025em] text-[#241B15] transition-colors group-hover:text-[#8C6D58] sm:text-2xl dark:text-[#F5F0E9] dark:group-hover:text-[#B18B70]">
+              {card.title}
+            </h3>
+
+            <p className="mt-3 flex-1 text-sm leading-6 text-[#756457] dark:text-[#B8ADA1]">
+              {card.snippet}
+            </p>
+
+            <div className="mt-5 flex items-center justify-between border-t border-[#E7DCCF] pt-4 text-xs font-semibold text-[#35271E] dark:border-white/10 dark:text-[#F5F0E9]">
+              <span>{card.ctaText}</span>
+              <ArrowUpRight
+                size={16}
+                className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              />
+            </div>
+          </div>
         </>,
-        'block overflow-hidden rounded-[16px] outline-none focus-visible:ring-2 focus-visible:ring-[#8C6D58]',
+        'flex flex-1 flex-col rounded-[16px] outline-none focus-visible:ring-2 focus-visible:ring-[#8C6D58] focus-visible:ring-offset-4 focus-visible:ring-offset-[#F7F4EE] dark:focus-visible:ring-offset-[#11100F]',
       )}
-
-      <div className="flex flex-1 flex-col pt-5">
-        <div className="mb-3 flex items-center justify-between gap-3">
-          <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#94765E] dark:text-[#B18B70]">
-            {card.category}
-          </span>
-          <span className="text-[10px] text-[#8A7868] dark:text-[#B8ADA1]">{card.metaText}</span>
-        </div>
-
-        <h3 className="font-sans-serif text-xl leading-snug tracking-[-0.025em] text-[#241B15] transition-colors group-hover:text-[#8C6D58] sm:text-2xl dark:text-[#F5F0E9] dark:group-hover:text-[#B18B70]">
-          {renderCardLink(card, card.title, 'outline-none focus-visible:underline')}
-        </h3>
-
-        <p className="mt-3 flex-1 text-sm leading-6 text-[#756457] dark:text-[#B8ADA1]">
-          {card.snippet}
-        </p>
-
-        <div className="mt-5 flex items-center justify-between border-t border-[#E7DCCF] pt-4 text-xs font-semibold text-[#35271E] dark:border-white/10 dark:text-[#F5F0E9]">
-          <span>{card.ctaText}</span>
-          <ArrowUpRight
-            size={16}
-            className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-          />
-        </div>
-      </div>
     </ScrollReveal>
   )
 
