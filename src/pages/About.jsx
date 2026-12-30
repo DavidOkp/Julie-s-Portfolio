@@ -307,12 +307,12 @@ const About = () => {
                       onTouchMove={handleTouchMove}
                       onTouchEnd={handleTouchEnd}
                     >
-                      <div className="relative h-[340px] sm:h-[420px] w-full overflow-hidden rounded-2xl bg-[#EADFCF]/30 dark:bg-[#211E1B]/50">
+                      <div className={`relative h-[340px] sm:h-[420px] w-full overflow-hidden rounded-2xl ${slide.mobileBgClassName || 'bg-[#EADFCF]/30 dark:bg-[#211E1B]/50'}`}>
                         <img
                           src={slide.image}
                           alt={slide.tag}
                           decoding="async"
-                          className="h-full w-full object-cover object-top filter contrast-[1.03] transition-transform duration-700 ease-out"
+                          className={`h-full w-full object-cover object-top filter transition-transform duration-700 ease-out ${slide.imageClassName || 'contrast-[1.03]'}`}
                         />
 
                         {/* Subtle bottom vignette for badge legibility */}
@@ -478,6 +478,18 @@ const About = () => {
           </div>
         </div>
 
+        {/* Subtle warm studio backdrop aura behind desktop portrait (softly deepens for light attire in light mode) */}
+        <div
+          aria-hidden="true"
+          className={`hidden lg:block pointer-events-none absolute right-0 top-0 z-[5] h-full min-h-[820px] w-[54%] xl:w-[56%] transition-opacity duration-1000 ease-in-out ${
+            heroSlides[heroSlide]?.lightBackdropGlow ? 'opacity-100 dark:opacity-30' : 'opacity-0'
+          }`}
+          style={{
+            background:
+              'radial-gradient(ellipse 68% 66% at 64% 52%, rgba(217, 199, 176, 0.36) 0%, rgba(185, 159, 130, 0.14) 44%, transparent 74%)',
+          }}
+        />
+
         {/* Right-Hand Hero Image Carousel for Desktop (Hidden on mobile/tablet to avoid muddy background overlaps) */}
         <div
           className="hidden lg:block pointer-events-none absolute right-0 top-0 z-10 h-full min-h-[820px] w-[54%] xl:w-[56%] select-none opacity-100"
@@ -496,7 +508,7 @@ const About = () => {
                 src={slide.image}
                 alt={slide.tag}
                 decoding="async"
-                className={`absolute inset-0 h-full w-full object-contain object-right-bottom filter contrast-[1.02] transition-[opacity,transform] duration-1000 ease-in-out ${isActive
+                className={`absolute inset-0 h-full w-full object-contain object-right-bottom filter transition-[opacity,transform] duration-1000 ease-in-out ${slide.imageClassName || 'contrast-[1.02]'} ${isActive
                   ? 'opacity-100 scale-100 z-10'
                   : 'opacity-0 scale-105 pointer-events-none z-0'
                   }`}

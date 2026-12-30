@@ -42,11 +42,11 @@ const Navbar = () => {
               className="h-11 w-11 rounded-[14px] object-cover object-[center_28%] shadow-[0_8px_20px_rgba(26,20,18,0.12)] dark:border dark:border-white/10 dark:shadow-[0_8px_20px_rgba(0,0,0,0.5)]"
             />
             <div className="flex flex-col gap-1">
-              <span className="text-sm font-extrabold leading-none tracking-wide text-[#1A1412] sm:text-base dark:text-[#F5F0E9]">
-                JULIANA ONUH
+              <span className="text-sm uppercase font-extrabold leading-none tracking-wide text-[#1A1412] sm:text-base dark:text-[#F5F0E9]">
+                Visionary Catalyst
               </span>
               <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-[#8C6D58] sm:text-[10px] dark:text-[#B18B70]">
-                Executive Portfolio
+                JULIANA ONUH
               </span>
             </div>
           </Link>

@@ -1,6 +1,6 @@
 import headshotImage from '../assets/red-head-shot.webp'
 import image2 from '../assets/black-pose.webp'
-import image3 from '../assets/madamJ.webp'
+import image3 from '../assets/white-pose.webp'
 
 export const heroSlides = [
     {
@@ -44,13 +44,18 @@ export const heroSlides = [
         badge: 'C-Suite & Board Counsel',
         titleStart: 'Guiding visionary founders from ',
         titleHighlight: 'ambitious startup',
-        titleEnd: ' to enduring enterprise.',
+        titleEnd: ' to enduring Business.',
         description:
             'Bridging the critical gap between entrepreneurial passion and institutional governance. From structuring internal control frameworks to executive mentorship, I partner with founders to build resilient organizations that outlast market cycles.',
         accentQuote: 'Liberating visionaries to lead with strategic confidence.',
         metric: 'Stanford Seed',
         metricLabel: 'Enterprise Transformation',
         image: image3,
+        imageClassName:
+            'contrast-[1.03] brightness-[0.98] saturate-[1.02] drop-shadow-[0_18px_36px_rgba(92,74,62,0.16)] dark:brightness-[0.93] dark:contrast-[1.05] dark:drop-shadow-[0_18px_36px_rgba(0,0,0,0.45)]',
+        mobileBgClassName:
+            'bg-gradient-to-b from-[#E5D7C3]/85 via-[#EFE6D8]/70 to-[#DFCEB8]/75 dark:from-[#26221F] dark:to-[#181513]',
+        lightBackdropGlow: true,
         watermark: 'Board Governance',
         ctaText: 'Get in Touch',
         ctaLink: '/contact',

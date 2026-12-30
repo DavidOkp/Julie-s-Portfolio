@@ -1,14 +1,14 @@
 export const socialLinks = [
   {
     name: 'LinkedIn',
-    url: 'https://www.linkedin.com/in/juliana-ede-onuh-fcca-34a87737/',
-    handle: '@juliana-ede-onuh',
+    url: 'https://www.linkedin.com/company/visionarycatalystpod/',
+    handle: '@visionarycatalystpod',
     category: 'Executive & Professional',
     icon: 'linkedin',
   },
   {
     name: 'YouTube',
-    url: 'https://youtube.com/@julianaedeonuh',
+    url: 'https://www.youtube.com/channel/UCBAo3DVyZisMiuth5h8FATQ',
     handle: '@julianaedeonuh',
     category: 'Insights & Keynotes',
     icon: 'youtube',
@@ -22,14 +22,14 @@ export const socialLinks = [
   },
   {
     name: 'Instagram',
-    url: 'https://instagram.com/julianaedeonuh',
-    handle: '@julianaedeonuh',
+    url: 'https://www.instagram.com/visionarycatalystpod/',
+    handle: '@visionarycatalystpod',
     category: 'Media & Advocacy',
     icon: 'instagram',
   },
   {
     name: 'Spotify',
-    url: 'https://open.spotify.com/user/julianaedeonuh',
+    url: 'https://open.spotify.com/show/26B8ke3uPltKSGjySeM9wE?si=zw6CrsRVR32y9bZWSV7plQ',
     handle: 'Juliana Onuh',
     category: 'Podcasts & Discussions',
     icon: 'spotify',

@@ -42,10 +42,10 @@ const platformConfig = {
 }
 
 const platformUrls = {
-  youtube: 'https://youtube.com/@julianaedeonuh',
-  spotify: 'https://spotify.com',
+  youtube: 'https://www.youtube.com/channel/UCBAo3DVyZisMiuth5h8FATQ',
+  spotify: 'https://open.spotify.com/show/26B8ke3uPltKSGjySeM9wE?si=zw6CrsRVR32y9bZWSV7plQ',
   tiktok: 'https://tiktok.com',
-  instagram: 'https://instagram.com',
+  instagram: 'https://www.instagram.com/visionarycatalystpod/',
 }
 
 const mediaCards = [

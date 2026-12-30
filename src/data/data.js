@@ -8,7 +8,7 @@ import headshotImage from '../assets/red-head-shot.webp'
     category: 'Financial Strategy',
     readTime: '8 min watch',
     image: headshotImage,
-    youtubeUrl: 'https://youtube.com/@julianaedeonuh', // Replace with exact video link
+    youtubeUrl: 'https://www.youtube.com/channel/UCBAo3DVyZisMiuth5h8FATQ', // Replace with exact video link
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ import headshotImage from '../assets/red-head-shot.webp'
     category: 'Healthcare Governance',
     readTime: '12 min watch',
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1200&auto=format&fit=crop',
-    youtubeUrl: 'https://youtube.com/@julianaedeonuh',
+    youtubeUrl: 'https://www.youtube.com/channel/UCBAo3DVyZisMiuth5h8FATQ',
   },
   {
     id: 3,
@@ -26,7 +26,7 @@ import headshotImage from '../assets/red-head-shot.webp'
     category: 'Executive Leadership',
     readTime: '10 min watch',
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop',
-    youtubeUrl: 'https://youtube.com/@julianaedeonuh',
+    youtubeUrl: 'https://www.youtube.com/channel/UCBAo3DVyZisMiuth5h8FATQ',
   },
 ]
 
